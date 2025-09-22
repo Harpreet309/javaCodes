@@ -1,0 +1,27 @@
+package array_programs;
+
+public class minMax {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+	
+	public static void minMaxArrayElement(int[] arr) {
+		int min = Integer.MAX_VALUE;
+		int max = Integer.MIN_VALUE;
+		
+		for(int n : arr) {
+			if(n>max) {
+				max = n;
+			} 
+			if(n<min){
+				min = n;
+			}
+		}
+		System.out.println("Maximum Value in array is :" + max);
+		System.out.println("Minimum Value in array is :" + min);
+		
+	}
+
+}

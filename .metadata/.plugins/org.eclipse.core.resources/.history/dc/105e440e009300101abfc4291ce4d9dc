@@ -1,0 +1,41 @@
+package stringProblems;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
+import java.util.Set;
+
+public class reverseWithoutSpecialChars {
+
+	public static void main(String[] args) {
+		
+		reverseChars("har%pr&ee@t!");
+	}
+	
+	public static void reverseChars(String input) {
+		
+		char[] chars = input.toCharArray();
+		StringBuilder sb = new StringBuilder(input.length());
+		int num = 0;
+		Map<Character, Integer> map = new HashMap<>();
+		for(char ch : chars) {
+			if(Character.isAlphabetic(ch)) {
+				sb.append(ch);
+			} else {
+				map.put(ch, num);
+			}
+			num++;
+		}
+		sb.reverse();
+		
+		for(Entry<Character, Integer> entry: map.entrySet()) {
+			int n = entry.getValue();
+			char c = entry.getKey();
+			sb.insert(n, c);
+		
+		}
+		System.out.println(sb.toString());
+		
+	}
+
+}

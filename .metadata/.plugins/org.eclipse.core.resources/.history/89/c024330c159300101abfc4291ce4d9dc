@@ -1,0 +1,21 @@
+package array_programs;
+
+public class moveZeros {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		moveZero(new int[] {1,2,0,3,0,0,5,6,0,0,9});
+	}
+	
+	public static void moveZero(int[] arr) {
+		int k = 0;
+		for(int num : arr ) {
+			if(num!=0) {
+				arr[k] = num;
+				k++;
+			}
+		}
+		System.out.println(arr);
+	}
+
+}
